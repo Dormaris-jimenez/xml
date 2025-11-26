@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen de XML</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 40px;
+background-color: #f4f4f9;
+}
+h1, h2 {
+color: #2e4a75;
+}
+.container {
+background: #ffffff;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+pre {
+background: #eaeaea;
+padding: 10px;
+border-radius: 5px;
+overflow-x: auto;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+}
+table, th, td {
+border: 1px solid #ccc;
+}
+th, td {
+padding: 8px;
+text-align: left;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Resumen de XML y su Uso</h1>
+
+
+<p><strong>XML</strong> (eXtensible Markup Language) es un lenguaje de marcado utilizado para almacenar, estructurar y transportar datos de forma legible tanto para humanos como para máquinas. Permite definir etiquetas personalizadas y su foco principal es el contenido, no la presentación.</p>
+
+
+<h2>Características de XML</h2>
+<ul>
+    <li>Extensible: permite crear etiquetas propias.</li>
+    <li>Compatible con diferentes plataformas y sistemas.</li>
+    <li>Estructura la información de forma jerárquica.</li>
+    <li>Intercambio de datos entre aplicaciones.</li>
+    <li>Separación entre contenido y presentación.</li>
+</ul>
+
+
+<h2>Usos Comunes de XML</h2>
+<table>
+    <tr>
+        <th>Uso</th>
+        <th>Ejemplo</th>
+    </tr>
+    <tr>
+        <td>Intercambio de datos</td>
+        <td>APIs, servicios web</td>
+    </tr>
+    <tr>
+        <td>Configuración de software</td>
+        <td>Android, aplicaciones de escritorio</td>
+    </tr>
+    <tr>
+        <td>Compatibilidad de datos</td>
+        <td>Empresas, sistemas bancarios</td>
+    </tr>
+    <tr>
+        <td>Archivos de documentos</td>
+        <td>Formatos .docx, .xlsx</td>
+    </tr>
+</table>
+
+
+<h2>Ejemplo de Código XML</h2>
+    <pre>
+        &lt;?xml version="1.0" encoding="UTF-8"?&gt;
+        &lt;Estudiante&gt;
+            &lt;Nombre&gt;Dormaris Jimenez&lt;/Nombre&gt;
+            &lt;Carrera&gt;Ingeniería en Sistemas&lt;/Carrera&gt;
+            &lt;Matricula&gt;20250125&lt;/Matricula&gt;
+            &lt;Asignaturas&gt;
+            &lt;Asignatura&gt;
+                &lt;Nombre&gt;Programación II&lt;/Nombre&gt;
+                &lt;Creditos&gt;4&lt;/Creditos&gt;
+            &lt;/Asignatura&gt;
+            &lt;Asignatura&gt;
+                &lt;Nombre&gt;Bases de Datos&lt;/Nombre&gt;
+                &lt;Creditos&gt;3&lt;/Creditos&gt;
+            &lt;/Asignatura&gt;
+          &lt;/Asignaturas&gt;
+        &lt;/Estudiante&gt;
+    </pre>
+</div>
+<footer>&copy; Dormaris Elizabeth Jimenez Batista </footer>
+</body>
+</html>
